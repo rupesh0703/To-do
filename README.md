@@ -11,7 +11,7 @@ A simple TO-DO built with HTML and JavaScript. Use the buttons to increment or d
 
 ## Run it
 
-Open `count.html` in a web browser.
+Open `https://to-do-rupesh.netlify.app/` in a web browser.
 
 ## Files
 
