@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Rup;
+    
+}
+@font-face {
+  font-family: "Rup";
+  src: url(font/Montserrat-VariableFont_wght.ttf);
+  font-style: normal;
+}
+body{
+    background-color:#FEFAE0 ;
+}
+.heading{
+   text-shadow: 0px 0px 1px #000000;
+   color: #000000;
+   text-align: center;
+   padding-top: 25px;
+   padding-bottom: 25px;
+   background-color: #FAEDCD;
+   font-family: Rup
+   
+}#ser{
+  height:250px ;
+  text-align: center;
+ 
+  }
+  
+#add{
+    margin: 125px auto;
+    height: 35px;
+    width: 40%;
+    padding: 25px;
+    height: 50px;
+    border-radius: 50px ;
+    border :1px solid whitesmoke;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 8px 34px;
+    font-size: 14px;
+    outline: bisque;
+}
+#add:hover{
+    border:0.5px solid rgb(113, 189, 255);
+    background-color: rgb(251, 251, 251);
+}
+#submit{
+    padding: 10px;
+    padding-left: 18px;
+    padding-right: 18px;
+    margin-left: 30px;
+    border: 1px solid rgb(245, 245, 245);
+    background-color:white;
+    border-radius: 10px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    font-size: 14px;
+}
+#submit:hover{
+    
+   background-color: #ebe9e9;
+}
+#add::placeholder {
+  color: #000000;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+#list{
+    
+    border-radius: 20px;
+    background-color: #E9EDC9;
+    padding: 14px  200px 10px 40px;
+    border-collapse: separate;
+    table-layout: fixed;
+    margin:20px auto;
+    width: 600px;
+    
+}
+.o{
+    
+    margin: 0px 10px 8px 20px;
+    
+}
+.data{
+    padding: 2px 300px 2px 2px ;
+}
+#table{
+    
+    justify-content: center;
+    display: none;
+    
+}
+
+td{
+   
+   
+    background-color: #e6ecc8;
+    padding: 8px 10px;
+    vertical-align: middle;
+    
+}
+
+td:nth-child(1) {
+  width: 45px;
+  text-align: center;
+}
+
+/* Column 2: Task Content — fills middle space, wraps long words instead of stretching */
+td:nth-child(2) {
+  width: auto;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+/* Column 3: Delete Button — stuck on the right */
+td:nth-child(3) {
+  width: 85px;
+  text-align: center;
+  
+}
+
+h3{
+    
+    text-align: center;
+    margin-top: 20px;
+}
+.del {
+    padding: 10px;
+    padding-left: 18px;
+    padding-right: 18px;
+    border: 1px solid rgb(245, 245, 245);
+    background-color:white;
+    border-radius: 10px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    font-size: 14px;
+}
+
+.del:hover {
+  background-color: #ebe9e9;
+}
+.tab{
+    display: none;
+  margin: 20px auto;
+  text-align: center;
+}
+.output{
+    height: 200px;
+    
+    
+}
+
+.tab {
+  width: min(90%, 800px);
+  margin: 20px auto;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 12px 0;
+}
+
+.tab th,
+.tab td {
+  width: 50%;
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.tab td {
+  overflow-wrap: anywhere;
+}
+
+#succeed div {
+  margin: 6px 0;
+  padding: 8px;
+  background:#e6ecc8 ;
+  
+  border-radius: 6px;
+}
+
+#deleted div {
+  margin: 6px 0;
+  padding: 8px;
+  background:#e6ecc8;
+ 
+  border-radius: 6px;
+}
+#succeed div:hover{
+ background: whitesmoke;
+  padding: 9px;
+   box-shadow: rgba(0, 0, 0, 0.2) 0px 0px 44px;
+}
+#deleted div:hover{
+  background: whitesmoke;
+   padding: 9px;
+   box-shadow: rgba(0, 0, 0, 0.2) 0px 0px 44px;
+}
+ td#succeed ,td#deleted {
+  background-color: #e6ecc8;
+  border-radius: 10px;
+  
+  
+}
+.check{
+  cursor: pointer;
+  height: 10px;
+  width: 10px;
+  appearance: none;
+  background-color:  white;
+  color: #000000;
+  border: 1px solid black ;
+  border-radius: 50%;
+}
+.check:hover{
+  border: 1px solid  rgb(0, 0, 0);
+  background: #d5dabd;
+  background-color: #e6ecc8;
+}
+#deleted div,#succeed div{
+  margin-bottom: 10px;
+}
